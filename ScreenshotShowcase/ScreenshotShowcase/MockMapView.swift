@@ -11,16 +11,16 @@ struct MockMapView: View {
             let size = proxy.size
             ZStack {
                 LinearGradient(
-                    colors: [Color(red: 0.08, green: 0.12, blue: 0.20), Color(red: 0.14, green: 0.18, blue: 0.24)],
+                    colors: [Color(red: 0.16, green: 0.28, blue: 0.45), Color(red: 0.12, green: 0.22, blue: 0.36)],
                     startPoint: .topLeading,
                     endPoint: .bottomTrailing
                 )
 
                 MapGrid()
-                    .opacity(0.2)
+                    .opacity(0.45)
 
                 RoadLayer()
-                    .stroke(Color.white.opacity(0.15), lineWidth: 10)
+                    .stroke(Color.white.opacity(0.2), lineWidth: 10)
 
                 RoadLayer()
                     .stroke(Color.white.opacity(0.35), lineWidth: 3)
