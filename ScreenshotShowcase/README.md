@@ -4,13 +4,17 @@ A tiny SwiftUI app that demonstrates `UIScreenshotServiceDelegate` by returning 
 clean, shareable PDF when the user selects Full Page in the screenshot UI. The
 Screen capture includes UI chrome (search bar, floating controls, bottom sheet),
 while Full Page returns a polished route poster without any chrome, similar to
-the Apple Maps example.
+the [Apple Maps example](https://x.com/zats/status/2018307140667212144).
 
 ## How It Works
 
 - Screen tab: the system captures exactly what’s visible, including UI overlays.
 - Full Page tab: the app’s `UIScreenshotServiceDelegate` provides a PDF that
   swaps in a shareable route poster layout.
+
+| Screen                                  | Full Page                                      |
+| --------------------------------------- | ---------------------------------------------- |
+| ![Screen](assets/screen-sceenshot.png)  | ![Full Page](assets/full-page-screenshot.png)  |
 
 ## Run It
 
